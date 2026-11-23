@@ -4,5 +4,17 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=()
   X-Frame-Options: SAMEORIGIN
 
+/
+  Cache-Control: no-store, no-cache, must-revalidate
+
+/index.html
+  Cache-Control: no-store, no-cache, must-revalidate
+
+/assets/data/verse-of-day.json
+  Cache-Control: no-store, no-cache, must-revalidate
+
+/assets/images/verse-of-day/*
+  Cache-Control: no-cache, max-age=0, must-revalidate
+
 /assets/*
   Cache-Control: no-cache
