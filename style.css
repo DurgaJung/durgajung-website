@@ -962,3 +962,19 @@ button{font:inherit}
     width:100%
   }
 }
+
+/* Match the supplied Finding Happiness Hindi cover's portrait proportions. */
+#book-finding-happiness-hindi .book-cover {
+  aspect-ratio: 2 / 3;
+  padding: 0;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+#book-finding-happiness-hindi .book-cover img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
