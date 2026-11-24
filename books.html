@@ -29,28 +29,27 @@
       box-shadow:0 3px 10px rgba(0,0,0,.16);
     }
 
-    .new-badge,
-    .book-body .book-new {
-      display:inline-block;
+    .new-badge {
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
       align-self:flex-start;
       width:fit-content;
-      flex:0 0 auto;
-      padding:3px 7px;
+      margin:0 0 14px;
+      padding:8px 17px;
+      border:1px solid rgba(255,225,150,.9);
       border-radius:999px;
-      background:#d60000;
-      color:#ffffff;
-      font-weight:800;
+      background:linear-gradient(135deg,#b31322 0%,#ed2638 52%,#9e0718 100%);
+      color:#fff8df;
+      font-size:13px;
+      font-weight:900;
+      letter-spacing:1.25px;
       line-height:1;
-      white-space:nowrap;
       text-transform:uppercase;
+      text-shadow:0 1px 2px rgba(0,0,0,.35);
+      box-shadow:0 0 0 3px rgba(211,30,48,.12),0 5px 16px rgba(145,0,20,.28);
       transform-origin:center;
-      animation:booksNewHeartbeat 1.4s ease-in-out infinite;
-    }
-
-    .new-badge {
-      margin:0 0 12px 0;
-      font-size:14px;
-      letter-spacing:.5px;
+      animation:booksNewHeartbeat 1.35s ease-in-out infinite;
     }
 
     @keyframes booksNewHeartbeat {
@@ -1201,7 +1200,7 @@
 
             <div class="book-body">
 
-              <span class="new-badge">New</span>
+              <span class="new-badge">✦ NEW BOOK ✦</span>
 
               <h3>Finding Happiness</h3>
 
@@ -1259,8 +1258,6 @@
             </div>
 
             <div class="book-body">
-
-              <span class="new-badge">New</span>
 
               <h3>How to Forgive</h3>
 
