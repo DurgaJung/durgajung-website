@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Verse of the Day, Philippians 2:3-4">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1b33"/><stop offset="1" stop-color="#243e63"/></linearGradient></defs>
+<rect width="1200" height="900" fill="url(#g)"/>
+<circle cx="600" cy="900" r="190" fill="#d9a94a" opacity=".28"/>
+<path d="M0 820 Q260 735 540 825 T1200 790 V900 H0Z" fill="#14294a"/>
+<path d="M0 865 Q340 800 690 868 T1200 850 V900 H0Z" fill="#091426"/>
+<rect x="28" y="28" width="1144" height="844" fill="none" stroke="#d9a94a" stroke-opacity=".5" stroke-width="2"/>
+<text x="600" y="100" text-anchor="middle" font-family="'Noto Sans Devanagari','Nirmala UI','Kohinoor Devanagari',Mangal,FreeSerif,serif" font-size="28" fill="#e5bd6a" >आजको बाइबल पद · VERSE OF THE DAY</text>
+<text x="600" y="180" text-anchor="middle" font-family="'Noto Sans Devanagari','Nirmala UI','Kohinoor Devanagari',Mangal,FreeSerif,serif" font-size="42" fill="#ffffff" font-weight="bold">फिलिप्पी २:३–४ · NNRV</text>
+<text x="600" y="275" text-anchor="middle" font-family="'Noto Sans Devanagari','Nirmala UI','Kohinoor Devanagari',Mangal,FreeSerif,serif" font-size="43" fill="#fdf8ec" >स्‍वार्थ वा अहङ्कारमा केही नगर, तर नम्रतामा</text>
+<text x="600" y="345" text-anchor="middle" font-family="'Noto Sans Devanagari','Nirmala UI','Kohinoor Devanagari',Mangal,FreeSerif,serif" font-size="43" fill="#fdf8ec" >एउटाले अर्कालाई आफूभन्‍दा श्रेष्‍ठ ठान।</text>
+<text x="600" y="415" text-anchor="middle" font-family="'Noto Sans Devanagari','Nirmala UI','Kohinoor Devanagari',Mangal,FreeSerif,serif" font-size="43" fill="#fdf8ec" >तिमीहरू हरेकले आफ्‍नै हित मात्र नखोज,</text>
+<text x="600" y="485" text-anchor="middle" font-family="'Noto Sans Devanagari','Nirmala UI','Kohinoor Devanagari',Mangal,FreeSerif,serif" font-size="43" fill="#fdf8ec" >तर अरूका हितलाई पनि हेर।</text>
+<line x1="500" y1="545" x2="700" y2="545" stroke="#d9a94a" stroke-width="3"/>
+<text x="600" y="600" text-anchor="middle" font-family="Georgia,'Times New Roman',FreeSerif,serif" font-size="28" fill="#e5bd6a" >Philippians 2:3–4 · NIV</text>
+<text x="600" y="650" text-anchor="middle" font-family="Georgia,'Times New Roman',FreeSerif,serif" font-size="29" fill="#dce5f2" font-style="italic">Do nothing out of selfish ambition or vain conceit. Rather, in humility</text>
+<text x="600" y="694" text-anchor="middle" font-family="Georgia,'Times New Roman',FreeSerif,serif" font-size="29" fill="#dce5f2" font-style="italic">value others above yourselves, not looking to your own interests</text>
+<text x="600" y="738" text-anchor="middle" font-family="Georgia,'Times New Roman',FreeSerif,serif" font-size="29" fill="#dce5f2" font-style="italic">but each of you to the interests of the others.</text>
+<text x="600" y="825" text-anchor="middle" font-family="Georgia,'Times New Roman',FreeSerif,serif" font-size="23" fill="#ffffff" >durgajung.com.np</text>
+</svg>
