@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Christmas illustration for Luke 2:10-11, good news of great joy">
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#07162f"/><stop offset=".58" stop-color="#183b63"/><stop offset="1" stop-color="#bd8050"/></linearGradient>
+ <radialGradient id="glow"><stop offset="0" stop-color="#fff5c7" stop-opacity=".95"/><stop offset=".22" stop-color="#f8d88b" stop-opacity=".42"/><stop offset="1" stop-color="#f8d88b" stop-opacity="0"/></radialGradient>
+ <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#283d50"/><stop offset="1" stop-color="#101d30"/></linearGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1200" height="900" fill="url(#sky)"/>
+<circle cx="880" cy="205" r="210" fill="url(#glow)"/>
+<g fill="#fff1c8" opacity=".8">
+ <circle cx="130" cy="130" r="2"/><circle cx="260" cy="210" r="2"/><circle cx="400" cy="95" r="2"/><circle cx="570" cy="175" r="2"/><circle cx="1040" cy="100" r="2"/><circle cx="1110" cy="270" r="2"/><circle cx="730" cy="80" r="2"/>
+</g>
+<path d="M880 90 L895 170 L975 185 L895 200 L880 280 L865 200 L785 185 L865 170Z" fill="#fff4cf"/>
+<circle cx="880" cy="185" r="135" fill="url(#glow)" opacity=".75"/>
+<path d="M0 590 Q180 505 350 565 T700 550 T1200 540 V900 H0Z" fill="#344b5a"/>
+<path d="M0 655 Q230 565 440 635 T850 610 T1200 625 V900 H0Z" fill="url(#ground)"/>
+<g fill="#101c2b">
+ <path d="M90 620 L90 530 L135 485 L180 530 L180 620Z"/><path d="M205 635 L205 555 L250 515 L295 555 L295 635Z"/>
+ <path d="M900 615 L900 535 L950 490 L1000 535 L1000 615Z"/><path d="M1020 630 L1020 555 L1060 520 L1100 555 L1100 630Z"/>
+</g>
+<g fill="#d8aa68" opacity=".8"><rect x="120" y="555" width="12" height="18"/><rect x="235" y="575" width="12" height="16"/><rect x="940" y="555" width="12" height="18"/><rect x="1050" y="575" width="12" height="16"/></g>
+<!-- stable -->
+<path d="M395 655 L600 495 L805 655 V795 H395Z" fill="#172538"/>
+<path d="M365 660 L600 470 L835 660 L808 676 L600 510 L392 676Z" fill="#b17b45"/>
+<path d="M440 680 H760 V795 H440Z" fill="#0b1727"/>
+<path d="M535 795 V690 Q600 625 665 690 V795Z" fill="#24384a"/>
+<!-- manger and warm light -->
+<ellipse cx="600" cy="760" rx="150" ry="48" fill="#f0c477" opacity=".18" filter="url(#soft)"/>
+<path d="M520 760 L680 760 L655 805 L545 805Z" fill="#9b7048"/>
+<path d="M540 742 Q600 710 660 742 L645 765 H555Z" fill="#e8bd76"/>
+<path d="M580 727 Q600 700 620 727 L630 748 H570Z" fill="#fff0c6"/>
+<path d="M0 820 Q280 785 510 835 T1200 820 V900 H0Z" fill="#091426" opacity=".85"/>
+<rect x="42" y="42" width="1116" height="816" rx="24" fill="none" stroke="#e7c17b" stroke-opacity=".6" stroke-width="2"/>
+<text x="600" y="130" text-anchor="middle" fill="#f6d99b" font-family="Georgia,serif" font-size="28" letter-spacing="5">THE GOOD NEWS OF CHRISTMAS</text>
+<text x="600" y="205" text-anchor="middle" fill="#fff8e9" font-family="Georgia,serif" font-size="48" font-weight="bold">GOOD NEWS OF GREAT JOY</text>
+<text x="600" y="255" text-anchor="middle" fill="#f3d8a2" font-family="Arial,sans-serif" font-size="25">“A Savior has been born to you”</text>
+<text x="600" y="835" text-anchor="middle" fill="#f4d69a" font-family="Georgia,serif" font-size="31">LUKE 2:10–11  ·  NNRV / NIV</text>
+</svg>
