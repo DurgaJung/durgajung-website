@@ -3922,3 +3922,137 @@ a.brand-mini:hover,a.brand-mini:focus,.brand-mini:hover span,.brand-mini:focus s
 /* footer alignment and headings */
 .site-footer .footer-main{text-align:left}
 .site-footer .footer-column h3{color:#f4b942}
+
+
+/* =========================================================
+   CHRISTMAS SEASON UI REFRESH — DECEMBER 2026
+   Seasonal visual layer; existing content and interactions retained.
+   ========================================================= */
+:root{
+  --xmas-navy:#08172f;
+  --xmas-blue:#132b4d;
+  --xmas-evergreen:#17483d;
+  --xmas-red:#8e2d3b;
+  --xmas-gold:#e7bd70;
+  --xmas-cream:#fbf7ee;
+  --xmas-line:#e9ddc8;
+}
+html{scroll-padding-top:84px}
+body{
+  background:
+    radial-gradient(circle at 8% 12%,rgba(231,189,112,.055) 0 2px,transparent 3px),
+    radial-gradient(circle at 91% 22%,rgba(23,72,61,.045) 0 2px,transparent 3px),
+    var(--xmas-cream);
+}
+.site-header{background:var(--xmas-navy)}
+.nav-wrap{
+  background:rgba(8,23,47,.97);
+  border-bottom:2px solid var(--xmas-gold);
+  box-shadow:0 10px 28px rgba(8,23,47,.22);
+}
+.nav-wrap::before{
+  content:"";
+  position:absolute;left:0;right:0;top:0;height:2px;
+  background:linear-gradient(90deg,transparent,var(--xmas-red),var(--xmas-gold),var(--xmas-evergreen),transparent);
+  pointer-events:none;
+}
+.nav{min-height:76px}
+.brand-mini,.brand-mini span,.nav .brand-mini,.nav .brand-mini span{color:#fff!important}
+.brand-mini:hover,.brand-mini:hover span{color:var(--xmas-gold)!important}
+.nav-links a{color:#e8edf4;border-radius:24px;transition:background .2s ease,color .2s ease}
+.nav-links a::after{background:var(--xmas-gold);height:2px}
+.nav-links a:hover{color:#fff;background:rgba(255,255,255,.08)}
+.nav-links a.active{color:var(--xmas-navy);background:var(--xmas-gold)}
+.menu-btn{background:var(--xmas-gold);border-color:var(--xmas-gold);color:var(--xmas-navy);border-radius:12px}
+.site-language-bar{background:#061226;border-bottom:1px solid rgba(231,189,112,.35)}
+.site-language-label{color:#f0e7d7}
+.site-language-btn{border-color:var(--xmas-gold);color:#fff;border-radius:24px}
+.site-language-btn.is-active{background:var(--xmas-gold);color:var(--xmas-navy)}
+.hero,.page-hero{
+  position:relative;
+  overflow:hidden;
+  background:
+    radial-gradient(ellipse at 84% 12%,rgba(231,189,112,.18),transparent 27rem),
+    radial-gradient(ellipse at 8% 95%,rgba(23,72,61,.42),transparent 30rem),
+    linear-gradient(135deg,#07152b 0%,#10294b 58%,#183b4a 100%);
+  border-bottom:3px solid var(--xmas-gold);
+  color:#fff;
+}
+.hero::after,.page-hero::after{
+  content:"✦      ·       ✧          ·       ✦";
+  position:absolute;right:5%;top:14%;color:rgba(247,222,171,.25);
+  font-size:clamp(22px,4vw,44px);letter-spacing:.45em;pointer-events:none;
+}
+.hero h1,.page-hero h1{color:#fff;text-shadow:0 3px 18px rgba(0,0,0,.18)}
+.hero h2,.hero .eyebrow,.page-hero .eyebrow{color:var(--xmas-gold)}
+.hero p,.hero .lead,.hero .nepali,.page-hero p{color:#edf1f5}
+.hero .eyebrow,.page-hero .eyebrow{
+  display:inline-flex;align-items:center;gap:9px;
+  padding:7px 13px;border:1px solid rgba(231,189,112,.42);
+  border-radius:30px;background:rgba(255,255,255,.07);
+}
+.hero .eyebrow::before,.page-hero .eyebrow::before{content:"✦";color:var(--xmas-gold)}
+.hero .btn.gold,.home-upcoming-copy .btn{background:var(--xmas-gold);color:#15233a;border-color:var(--xmas-gold)}
+.hero .btn.gold:hover,.home-upcoming-copy .btn:hover{background:#f5d99f;color:#15233a}
+.hero .btn.outline{border-color:rgba(255,255,255,.55);color:#fff;background:rgba(255,255,255,.04)}
+.hero .btn.outline:hover{background:#fff;color:var(--xmas-navy)}
+.section.alt{background:linear-gradient(180deg,#f6f0e5,#fbf8f1);border-color:var(--xmas-line)}
+.section-head h2,.book-section h2,.about-story h2{color:var(--xmas-navy)}
+.section-head .sub{color:#687386}
+.feature-card,.update-card,.book-card,.info-card,.panel,
+.home-book-card,.home-software-card,.home-sermon-card{
+  border:1px solid var(--xmas-line);border-radius:20px;
+  box-shadow:0 14px 38px rgba(8,23,47,.075);
+  background:#fff;
+}
+.feature-card,.update-card{border-top:4px solid var(--xmas-evergreen)}
+.home-book-body,.home-sermon-body{border-top:3px solid var(--xmas-gold)}
+.book-cover,.home-book-cover{background:linear-gradient(145deg,#f7efdf,#e9dfca)}
+.home-book-body>a,.home-sermon-body>a,.home-text-link{color:var(--xmas-red)}
+.home-tag-gold{background:#f5e4bd;border-color:#e7bd70;color:#60431a}
+.home-combo-strip{background:linear-gradient(105deg,#17483d,#123b37 55%,#8e2d3b);border-color:var(--xmas-gold)}
+.home-upcoming-card{
+  background:radial-gradient(circle at 88% 8%,rgba(231,189,112,.22),transparent 24rem),
+    linear-gradient(135deg,#08172f,#143c45);
+  border:1px solid var(--xmas-gold);box-shadow:0 20px 50px rgba(8,23,47,.16)
+}
+.btn{border-radius:28px;transition:transform .18s ease,background .18s ease,box-shadow .18s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(8,23,47,.14)}
+.btn:not(.gold){background:var(--xmas-navy);color:#fff}
+.btn.outline{background:transparent;color:var(--xmas-navy);border-color:#b9c2ce}
+.home-rotating-banner{
+  border:1px solid rgba(231,189,112,.8);
+  box-shadow:0 18px 42px rgba(8,23,47,.2),0 0 0 5px rgba(231,189,112,.08);
+}
+.home-rotating-banner .banner-slide{border-radius:inherit}
+.site-footer{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(ellipse at 85% 0%,rgba(23,72,61,.5),transparent 28rem),
+    linear-gradient(135deg,#061226,#10294b);
+  border-top:3px solid var(--xmas-gold);
+}
+.site-footer::before{
+  content:"✦  ✧  ✦  ✧  ✦";
+  position:absolute;right:5%;top:8px;color:rgba(231,189,112,.2);
+  font-size:24px;letter-spacing:.4em;pointer-events:none;
+}
+.site-footer .footer-column h3{color:var(--xmas-gold)}
+.site-footer p,.site-footer .footer-nav,.site-footer a{color:#e3eaf2}
+.site-footer a:hover{color:var(--xmas-gold)}
+@media(max-width:1100px){
+  .nav-links{background:#08172f;border:1px solid rgba(231,189,112,.55);box-shadow:0 18px 34px rgba(0,0,0,.2)}
+  .nav-links a{color:#f1f3f6}
+  .nav-links a:hover{background:#17483d;color:#fff}
+  .nav-links a.active{background:var(--xmas-gold);color:var(--xmas-navy)}
+}
+@media(max-width:640px){
+  .hero.home-hero{padding:56px 0 52px}
+  .hero::after,.page-hero::after{right:3%;top:7%;font-size:20px;letter-spacing:.2em}
+  .nav{min-height:66px}
+  .home-rotating-banner-wrap{padding-bottom:36px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .btn,.feature-card,.book-card,.info-card{transition:none!important}
+}
