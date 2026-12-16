@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">The Word became flesh — Christmas Nativity</title>
+<desc id="desc">A star shines over Bethlehem and a humble stable where Mary and Joseph watch over the newborn Jesus.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#06142e"/><stop offset=".58" stop-color="#12345b"/><stop offset="1" stop-color="#31516b"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#fff9dc" stop-opacity=".95"/><stop offset=".18" stop-color="#f7d98a" stop-opacity=".48"/><stop offset="1" stop-color="#f7d98a" stop-opacity="0"/></radialGradient>
+ <linearGradient id="light" x2="0" y2="1"><stop stop-color="#ffe9a6"/><stop offset="1" stop-color="#e99a43" stop-opacity=".12"/></linearGradient>
+ <linearGradient id="hill" x2="0" y2="1"><stop stop-color="#243f5d"/><stop offset="1" stop-color="#0a1a30"/></linearGradient>
+ <linearGradient id="stable" x2="0" y2="1"><stop stop-color="#85552f"/><stop offset="1" stop-color="#2d211d"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="24"/></filter>
+</defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<circle cx="1050" cy="180" r="250" fill="url(#glow)" filter="url(#blur)"/>
+<g fill="#fff1c4" opacity=".8">
+ <circle cx="130" cy="112" r="2"/><circle cx="260" cy="220" r="2"/><circle cx="390" cy="92" r="2"/><circle cx="560" cy="180" r="2"/><circle cx="690" cy="80" r="2"/><circle cx="860" cy="230" r="2"/><circle cx="1210" cy="100" r="2"/><circle cx="1390" cy="245" r="2"/><circle cx="1510" cy="120" r="2"/><circle cx="113" cy="330" r="2"/><circle cx="470" cy="310" r="2"/><circle cx="1320" cy="355" r="2"/>
+</g>
+<g transform="translate(1050 190)" fill="#fff1bd">
+ <path d="M0-115 18-18 115 0 18 18 0 115 -18 18 -115 0 -18-18Z"/>
+ <circle r="27" fill="#fffdf0"/>
+</g>
+<path d="M0 580 Q260 490 490 565 T950 550 T1600 520 V900 H0Z" fill="url(#hill)"/>
+<path d="M0 690 Q310 610 600 690 T1120 650 T1600 630 V900 H0Z" fill="#0b1c31"/>
+<!-- Bethlehem in the distance -->
+<g fill="#b7a17a" opacity=".9">
+ <path d="M1110 540v-92h52v92zm58 0V410h68v130zm74 0v-76h50v76zm58 0V435h80v105zm87 0v-105h58v105z"/>
+ <path d="M1178 410l34-28 34 28zm82 54 25-20 25 20zm145-29 28-23 28 23z"/>
+ <path d="M1210 380v-35h8v35zm240 54v-38h8v38z"/>
+</g>
+<g fill="#f7cf7b" opacity=".95">
+ <g><rect x="1125" y="480" width="9" height="13"/><rect x="1144" y="480" width="9" height="13"/><rect x="1180" y="440" width="10" height="14"/><rect x="1202" y="440" width="10" height="14"/><rect x="1248" y="460" width="10" height="14"/><rect x="1270" y="460" width="10" height="14"/><rect x="1325" y="455" width="10" height="14"/><rect x="1350" y="455" width="10" height="14"/><rect x="1410" y="475" width="10" height="14"/><rect x="1440" y="475" width="10" height="14"/></g>
+</g>
+<!-- stable roof and walls -->
+<path d="M95 610 480 335 885 610 830 660 480 430 150 665Z" fill="#211d1c"/>
+<path d="M135 610 480 375 840 610 810 642 480 420 165 642Z" fill="#70472b"/>
+<path d="M185 620h610v280H185Z" fill="url(#stable)"/>
+<path d="M230 620h520v280H230Z" fill="#171a20" opacity=".55"/>
+<path d="M175 620h650" stroke="#c18a50" stroke-width="18"/>
+<path d="M220 640v260M780 640v260" stroke="#55351f" stroke-width="24"/>
+<path d="M250 645 480 475 750 645" fill="none" stroke="#bd8750" stroke-width="12"/>
+<!-- warm stable glow -->
+<ellipse cx="500" cy="740" rx="310" ry="190" fill="#f3a94f" opacity=".18" filter="url(#blur)"/>
+<path d="M330 820 Q500 740 680 820" fill="none" stroke="#e4b36b" stroke-width="14" opacity=".55"/>
+<!-- manger -->
+<path d="M390 710h230l-25 95H415Z" fill="#8c5a31" stroke="#d29b5d" stroke-width="9"/>
+<path d="M415 704l-35 120m220-120 35 120" stroke="#55371f" stroke-width="15"/>
+<path d="M410 706q90-48 190 0" fill="none" stroke="#f0cf8d" stroke-width="18"/>
+<!-- baby -->
+<ellipse cx="505" cy="682" rx="43" ry="24" fill="#f4d5ad"/>
+<circle cx="466" cy="669" r="25" fill="#e9bd95"/>
+<path d="M462 692q70-25 120 10l-25 32q-58 5-100-13Z" fill="#f3e5c9"/>
+<path d="M447 703q55 30 130 10" fill="none" stroke="#c49b69" stroke-width="7"/>
+<!-- Mary kneeling -->
+<path d="M280 820q-12-95 48-160 45-48 100 6 42 50 15 130l-35 85H290Z" fill="#315b8c"/>
+<path d="M328 690q-10-70 40-105 44-29 81 11l-12 66q-52 2-109 28Z" fill="#e6ddc8"/>
+<ellipse cx="400" cy="626" rx="28" ry="34" fill="#d7a57f"/>
+<path d="M371 623q-7-53 39-63 36 7 42 53-38-20-81 10Z" fill="#e7e0d3"/>
+<path d="M392 658q52 10 85 44" fill="none" stroke="#d7a57f" stroke-width="18" stroke-linecap="round"/>
+<!-- Joseph -->
+<path d="M660 830q-22-105 6-205 25-78 83-75 62 7 66 87l-10 194Z" fill="#70452e"/>
+<path d="M696 590q-5-48 35-65 42 6 50 55l-18 50h-60Z" fill="#d9b28e"/>
+<path d="M690 590q-4-73 49-86 51 15 53 80-42-24-102 6Z" fill="#35271f"/>
+<path d="M820 545q36 110 12 290" fill="none" stroke="#9d7548" stroke-width="12" stroke-linecap="round"/>
+<!-- straw and lantern -->
+<g stroke="#e6b56d" stroke-width="7" stroke-linecap="round" opacity=".9"><path d="M260 858l105-30m-45 42 130-25m80 18 90-34m-25 52 130-42m-350-85 80-15m130 20 90-18"/></g>
+<path d="M250 500h45v78h-45Z" fill="#d39b50" stroke="#e9c27b" stroke-width="6"/>
+<path d="M270 510v58" stroke="#ffe4a4" stroke-width="7"/>
+<path d="M270 580v25" stroke="#a87a43" stroke-width="5"/>
+<!-- foreground lamb -->
+<ellipse cx="140" cy="830" rx="80" ry="48" fill="#e8dfcb"/><circle cx="202" cy="806" r="32" fill="#e8dfcb"/><path d="M110 864v25m70-25v25" stroke="#5a4436" stroke-width="12" stroke-linecap="round"/>
+<g fill="#f3cf8b" opacity=".8"><circle cx="520" cy="590" r="4"/><circle cx="560" cy="620" r="3"/><circle cx="350" cy="570" r="3"/><circle cx="735" cy="700" r="4"/></g>
+<rect x="0" y="0" width="1600" height="900" fill="none" stroke="#e7bd70" stroke-opacity=".32" stroke-width="8"/>
+</svg>
