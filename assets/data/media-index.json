@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T11:08:52.745281+00:00",
-  "count": 176,
+  "generated_at": "2026-12-16T09:36:56.508748+00:00",
+  "count": 177,
   "items": [
     {
       "path": "/assets/images/Durga_Jung_Kunwar_Signature_Transparent.png",
@@ -1648,6 +1648,16 @@
       "format": "SVG",
       "category": "verse-of-day",
       "bytes": 3414,
+      "width": null,
+      "height": null,
+      "jpeg_fallback": null
+    },
+    {
+      "path": "/assets/images/verse-of-day/2026-12-16-john-1-14.svg",
+      "name": "2026-12-16-john-1-14.svg",
+      "format": "SVG",
+      "category": "verse-of-day",
+      "bytes": 5801,
       "width": null,
       "height": null,
       "jpeg_fallback": null
