@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T18:45:42.399059+00:00",
-  "count": 178,
+  "generated_at": "2027-01-01T18:50:24.211914+00:00",
+  "count": 179,
   "items": [
     {
       "path": "/assets/images/Durga_Jung_Kunwar_Signature_Transparent.png",
@@ -231,6 +231,16 @@
       "width": 512,
       "height": 512,
       "jpeg_fallback": "/assets/images/favicon.jpg"
+    },
+    {
+      "path": "/assets/images/finding-happiness-hi.jpg",
+      "name": "finding-happiness-hi.jpg",
+      "format": "JPG",
+      "category": "general",
+      "bytes": 7088,
+      "width": 180,
+      "height": 265,
+      "jpeg_fallback": null
     },
     {
       "path": "/assets/images/gallery/bible-teaching-visual-presentation.jpg",
