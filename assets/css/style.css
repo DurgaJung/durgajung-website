@@ -4197,3 +4197,104 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(231,189,112,.3);b
  html{scroll-behavior:auto}
  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+
+/* =========================================================
+   2027 YEAR-ROUND DESIGN SYSTEM — navy, gold and white
+   ========================================================= */
+:root{
+  --ink:#14243a;
+  --muted:#617086;
+  --navy:#0b1f38;
+  --navy2:#15395c;
+  --gold:#b58a3a;
+  --gold2:#d8b66c;
+  --paper:#ffffff;
+  --wash:#f4f7fb;
+  --line:#dce4ee;
+  --shadow:0 12px 34px rgba(11,31,56,.09);
+  --radius:18px;
+  --max:1180px;
+}
+body{color:var(--ink);background:#fff}
+.site-header{background:var(--navy)}
+.brand-banner{display:block}
+.nav-wrap{
+  background:rgba(8,27,49,.97);
+  border-bottom:1px solid rgba(216,182,108,.35);
+  box-shadow:0 8px 24px rgba(7,24,43,.16);
+}
+.nav{min-height:72px}
+.brand-mini,.brand-mini span,.nav .brand-mini,.nav .brand-mini span{
+  color:#fff!important;
+}
+.brand-mini span{color:var(--gold2)!important}
+.brand-mini:hover,.brand-mini:hover span{color:var(--gold2)!important}
+.nav-links a{color:#edf3fa}
+.nav-links a::after{background:var(--gold2)}
+.nav-links a:hover,.nav-links a.active{color:var(--gold2)}
+.menu-btn{
+  border:1px solid rgba(216,182,108,.55);
+  background:#15395c;color:#fff;border-radius:10px;
+}
+.hero{
+  background:radial-gradient(ellipse at 85% 10%,rgba(216,182,108,.18),transparent 34%),linear-gradient(135deg,#f7f9fc,#fff 65%);
+  border-bottom:1px solid var(--line);
+}
+.page-hero{
+  background:radial-gradient(ellipse at 88% 10%,rgba(216,182,108,.18),transparent 34%),linear-gradient(135deg,#f2f6fb,#fff 70%);
+  border-bottom:1px solid var(--line);
+}
+.hero h1,.page-hero h1,.section-head h2,.book-section h2{color:var(--navy)}
+.hero h2,.section-head .sub,.eyebrow,.book-local{color:#9a7028}
+.lead,.hero .nepali,.page-hero p{color:#52647a}
+.section.alt{background:var(--wash);border-color:var(--line)}
+.feature-card,.update-card,.book-card,.info-card,.panel{
+  border:1px solid var(--line);
+  border-radius:18px;
+  box-shadow:0 5px 20px rgba(11,31,56,.055);
+}
+.feature-card,.update-card{background:#fff}
+.feature-card h3,.update-card h3,.book-body h3,.info-card h3{color:var(--navy)}
+.feature-card p,.update-card p,.book-desc{color:#53647a}
+.btn{
+  background:var(--navy);border-radius:9px;
+  box-shadow:0 4px 12px rgba(11,31,56,.10);
+}
+.btn:hover{background:var(--navy2)}
+.btn.gold{background:var(--gold);color:#fff}
+.btn.gold:hover{background:#956b25}
+.btn.outline{background:#fff;color:var(--navy);border-color:#cbd6e3}
+.book-cover{background:linear-gradient(145deg,#f4f0e6,#e9eef5);padding:18px}
+.book-card{overflow:hidden}
+.book-body{gap:2px}
+.book-new,.new-badge{box-shadow:0 4px 14px rgba(145,0,20,.20)}
+.notice{border-left-color:var(--gold);background:#fbf7ee;color:#604d2d}
+.site-footer{
+  background:linear-gradient(135deg,#081a30,#123454);
+  border-top:3px solid var(--gold);
+  color:#eef3f8;
+}
+.site-footer p,.footer-nav{color:#d9e2ec}
+.site-footer .rights{color:#fff}
+.site-footer a:hover{color:var(--gold2)}
+.catalog-toolbar,.book-language-filter{margin-top:26px}
+.book-language-filter button{
+  border-color:var(--gold);color:#8a641f;
+  border-radius:999px;background:#fff;
+}
+.book-language-filter button.is-active,
+.book-language-filter button[aria-pressed="true"]{
+  background:var(--navy);border-color:var(--navy);color:#fff;
+}
+@media(max-width:1100px){
+ .nav-links{background:#0b1f38;border-color:rgba(216,182,108,.4)}
+ .nav-links a{color:#f3f6fa}
+ .nav-links a:hover,.nav-links a.active{background:#15395c;color:#f2d28a}
+}
+@media(hover:hover){
+ .feature-card:hover,.update-card:hover,.book-card:hover,.info-card:hover{
+  border-color:rgba(181,138,58,.48);
+  box-shadow:0 16px 38px rgba(11,31,56,.13);
+ }
+}
