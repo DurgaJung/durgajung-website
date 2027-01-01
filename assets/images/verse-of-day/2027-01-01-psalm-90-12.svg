@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">A new year shaped by God's wisdom</title>
+<desc id="desc">A sunrise over mountains, a winding path, and an open Bible in the foreground.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#09213d"/><stop offset=".56" stop-color="#315b7c"/><stop offset="1" stop-color="#f0b96d"/></linearGradient>
+ <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff4c7"/><stop offset="1" stop-color="#e6a54f"/></linearGradient>
+ <linearGradient id="mount" x2="0" y2="1"><stop stop-color="#294e69"/><stop offset="1" stop-color="#102d48"/></linearGradient>
+ <linearGradient id="path" x2="0" y2="1"><stop stop-color="#e4bd7b"/><stop offset="1" stop-color="#9c6d36"/></linearGradient>
+ <linearGradient id="page" x2="0" y2="1"><stop stop-color="#fffef8"/><stop offset="1" stop-color="#e9e1d0"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="28"/></filter>
+</defs>
+<rect width="1200" height="800" fill="url(#sky)"/>
+<circle cx="850" cy="260" r="155" fill="#f8d99a" opacity=".25" filter="url(#glow)"/>
+<circle cx="850" cy="260" r="95" fill="url(#sun)"/>
+<path d="M0 445 170 280 295 400 455 205 620 420 760 275 910 430 1045 300 1200 450V800H0Z" fill="#597b8a" opacity=".8"/>
+<path d="m0 505 205-190 125 142 180-235 190 265 130-160 170 185 120-130 80 85v333H0Z" fill="url(#mount)"/>
+<path d="M0 560 160 455l140 72 165-130 160 142 145-95 165 125 145-85 120 80v236H0Z" fill="#0c2944"/>
+<path d="M610 800c48-125 77-183 151-255 54-53 112-83 180-105 59-19 112-26 172-26v386Z" fill="url(#path)" opacity=".95"/>
+<path d="M0 660c140-34 250-28 364 12 83 29 151 64 225 128H0Z" fill="#102b40"/>
+<path d="M1200 620c-155-22-278-8-389 42-71 32-124 77-170 138h559Z" fill="#0c243b"/>
+<g transform="translate(260 540)">
+ <path d="M0 105Q140 42 280 105V230Q140 167 0 230Z" fill="#b58a48" opacity=".7"/>
+ <path d="M0 88Q140 25 280 88V218Q140 155 0 218Z" fill="url(#page)" stroke="#d4c7ae" stroke-width="5"/>
+ <path d="M280 88Q420 25 560 88V218Q420 155 280 218Z" fill="url(#page)" stroke="#d4c7ae" stroke-width="5"/>
+ <path d="M280 88v130" stroke="#b5a68c" stroke-width="5"/>
+ <path d="M42 116q95-34 190 0M42 143q95-34 190 0M42 170q95-34 190 0M326 116q95-34 190 0M326 143q95-34 190 0M326 170q95-34 190 0" fill="none" stroke="#b8ad9a" stroke-width="4" opacity=".7"/>
+ <path d="M280 89Q140 32 0 88M280 89Q420 32 560 88" fill="none" stroke="#fff" stroke-width="5" opacity=".7"/>
+</g>
+<path d="M0 760Q260 700 480 780T900 760T1200 780V800H0Z" fill="#081b30"/>
+<text x="600" y="92" fill="#fff4d2" font-family="Georgia,serif" font-size="31" text-anchor="middle" letter-spacing="7">A NEW YEAR • GOD'S WISDOM</text>
+<text x="600" y="137" fill="#f6d28a" font-family="Arial,sans-serif" font-size="18" text-anchor="middle" letter-spacing="3">PSALM 90:12</text>
+</svg>
